@@ -1,0 +1,6 @@
+@ShardingAPI_HostAddress = http://localhost:5098
+
+GET {{ShardingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
